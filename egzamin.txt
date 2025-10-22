@@ -1,0 +1,3 @@
+Mac OS i Windows 11
+PyCharm
+Python
